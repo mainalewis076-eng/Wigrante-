@@ -434,3 +434,9 @@ input,textarea,select{user-select:text;-webkit-user-select:text}
 .thought::after{content:"";position:absolute;right:-9px;bottom:-4px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #0000a0}
 .thought::before{content:"";position:absolute;right:-17px;bottom:-12px;width:5px;height:5px;border-radius:50%;background:#fff;border:1.5px solid #0000a0}
 @keyframes tpop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+
+/* proof viewer swipes like the scroll */
+#ev-m{justify-content:flex-start;align-items:stretch;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#ev-m::-webkit-scrollbar{display:none}
+.evs{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;min-width:0}
+.evs img,.evs video{max-width:100%;max-height:100%;object-fit:contain}
